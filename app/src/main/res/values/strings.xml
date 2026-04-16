@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">YourAppName</string>
+    <string name="main_title">Главный экран</string>
+    <string name="second_title">Второй экран</string>
+    <string name="third_title">Третий экран</string>
+    <string name="open_second">Открыть второй экран</string>
+    <string name="open_third">Открыть третий экран</string>
+    <string name="open_map">Открыть карту</string>
+    <string name="back">Назад</string>
+    <string name="app_name" tools:ignore="DuplicateDefinition">KS-22.241_GoncharenkoV.I._v27</string>
+</resources>
